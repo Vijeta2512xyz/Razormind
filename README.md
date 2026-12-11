@@ -4,7 +4,7 @@
 
 RazorMind is an end-to-end payment reliability and incident intelligence system that detects payment incidents, diagnoses their root causes, estimates financial impact, executes bounded recovery strategies, and generates grounded incident reports.
 
-Built for the **Razorpay AI Buildathon 2026**.
+
 
 > **Core principle:** Use deterministic systems for detection and control. Use AI for reasoning and explanation.
 
@@ -796,9 +796,7 @@ Potential extensions include:
 
 ---
 
-#  Razorpay AI Buildathon 2026
 
-RazorMind was built for the **Razorpay AI Buildathon 2026** around the problem of payment reliability and incident intelligence.
 
 The project focuses on:
 
